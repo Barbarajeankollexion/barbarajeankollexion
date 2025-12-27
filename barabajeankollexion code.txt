@@ -1,0 +1,42 @@
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+
+export default function LuxuryHairBusinessWebsite() {
+return (
+<div className="min-h-screen bg-neutral-950 text-neutral-100">
+{/* Hero */}
+<section className="px-6 py-24 text-center bg-gradient-to-r from-black via-neutral-900 to-black">
+<motion.h1
+initial={{ opacity: 0, y: -30 }}
+animate={{ opacity: 1, y: 0 }}
+transition={{ duration: 0.7 }}
+className="text-5xl md:text-6xl font-bold mb-6 tracking-wide"
+>
+BARBARA JEAN KOLLEXTION
+</motion.h1>
+<p className="max-w-xl mx-auto mb-8 text-lg text-neutral-300">
+Luxury bundles, wigs & hair care — crafted for confidence.
+</p>
+<div className="flex justify-center gap-4">
+<Button className="rounded-2xl bg-gold-500 hover:bg-gold-600">Shop Now</Button>
+<Button variant="outline" className="rounded-2xl">DM to Order</Button>
+</div>
+</section>
+
+
+{/* Products */}
+<section className="px-6 py-20 max-w-7xl mx-auto">
+<h2 className="text-3xl font-semibold text-center mb-14">Shop Our Collection</h2>
+<div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+{["Luxury Bundles", "HD Lace Wigs", "Hair Care Essentials"].map((item, i) => (
+<Card key={i} className="bg-neutral-900 border-neutral-800 rounded-2xl shadow-xl">
+<CardContent className="p-8 text-center">
+<h3 className="text-xl font-semibold mb-4">{item}</h3>
+<p className="text-neutral-400 mb-6">Top-tier quality with long-lasting wear.</p>
+<Button className="rounded-xl bg-white text-black hover:bg-neutral-200">
+View Products
+</Button>
+</CardContent>
+</Card>
